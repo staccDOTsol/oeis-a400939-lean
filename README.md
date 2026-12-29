@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a400939-lean
 
 Standalone zero-import Lean `4.37.1` proof of exact growth bounds, unique halving-entry criterion, freshness of halving steps, and kernel-verified 25-term prefix for the halving Recaman walk [OEIS A400939](https://oeis.org/A400939) ([google-deepmind/formal-conjectures#12838](https://github.com/google-deepmind/formal-conjectures/pull/12838)):
